@@ -1170,5 +1170,4 @@ updateDashboard();
 def home():
     return render_template_string(HTML)
 
-
 # Vercel detects this top-level Flask object automatically: app
